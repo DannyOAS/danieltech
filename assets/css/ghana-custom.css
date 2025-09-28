@@ -1,0 +1,406 @@
+/* Ghana Tech Company Custom Styles */
+
+:root {
+  --ghana-green: #006B3F;
+  --ghana-gold: #FCD116;
+  --ghana-red: #CE1126;
+  --primary-color: #006B3F;
+  --secondary-color: #FCD116;
+  --accent-color: #CE1126;
+  --text-dark: #2D2D2D;
+  --text-light: #666666;
+  --white: #FFFFFF;
+  --light-bg: #F9F9F9;
+}
+
+/* Override primary brand colors */
+.ud-header {
+  background: var(--ghana-green);
+}
+
+.ud-hero {
+  background: linear-gradient(135deg, var(--ghana-green) 0%, #004d2d 100%);
+}
+
+/* Buttons with Ghana colors */
+.ud-main-btn {
+  background: var(--ghana-green);
+  color: var(--white);
+  border: 2px solid var(--ghana-green);
+}
+
+.ud-main-btn:hover {
+  background: transparent;
+  color: var(--ghana-green);
+}
+
+.ud-white-btn {
+  background: var(--white);
+  color: var(--ghana-green);
+  border: 2px solid var(--white);
+}
+
+.ud-white-btn:hover {
+  background: transparent;
+  color: var(--white);
+  border-color: var(--white);
+}
+
+/* Gold accent buttons */
+.btn-gold {
+  background: var(--ghana-gold);
+  color: var(--text-dark);
+  border: 2px solid var(--ghana-gold);
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-gold:hover {
+  background: transparent;
+  color: var(--ghana-gold);
+  border-color: var(--ghana-gold);
+}
+
+/* Section titles with Ghana green */
+.ud-section-title h2 {
+  color: var(--ghana-green);
+}
+
+/* Features with Ghana accent colors */
+.ud-single-feature:hover .ud-feature-icon {
+  background: var(--ghana-green);
+  color: var(--white);
+}
+
+.ud-feature-icon i {
+  color: var(--ghana-green);
+}
+
+/* Pricing cards with Ghana styling */
+.ud-single-pricing.active {
+  border-color: var(--ghana-green);
+}
+
+.ud-single-pricing.active .ud-pricing-header h3 {
+  color: var(--ghana-green);
+}
+
+.ud-pricing-header h4 {
+  color: var(--ghana-green);
+}
+
+/* Team section adjustments */
+.ud-team-socials li a:hover {
+  background: var(--ghana-green);
+  color: var(--white);
+}
+
+/* Footer with Ghana green background */
+.ud-footer {
+  background: var(--ghana-green);
+}
+
+/* Contact form styling */
+.ud-contact-form-wrapper {
+  border-top: 3px solid var(--ghana-gold);
+}
+
+.ud-form-group label {
+  color: var(--ghana-green);
+  font-weight: 600;
+}
+
+.ud-form-group input:focus,
+.ud-form-group textarea:focus {
+  border-color: var(--ghana-green);
+}
+
+/* Ghana-specific service cards */
+.service-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s;
+  height: 100%;
+  border-top: 4px solid var(--ghana-green);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 40px rgba(0, 107, 63, 0.15);
+}
+
+.service-card-icon {
+  width: 70px;
+  height: 70px;
+  background: var(--ghana-gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  font-size: 30px;
+  color: var(--ghana-green);
+}
+
+/* Mobile Money badges */
+.payment-methods {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.payment-badge {
+  background: var(--white);
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 2px solid var(--ghana-gold);
+  font-weight: 600;
+  color: var(--ghana-green);
+}
+
+/* Currency styling */
+.currency {
+  color: var(--ghana-green);
+  font-weight: 700;
+}
+
+.price-ghs::before {
+  content: "GHS ";
+  font-size: 0.8em;
+  vertical-align: top;
+}
+
+/* Ghana address format */
+.ghana-address {
+  background: var(--light-bg);
+  padding: 15px;
+  border-left: 4px solid var(--ghana-gold);
+  margin: 15px 0;
+}
+
+/* Testimonial cards with Ghana styling */
+.ud-single-testimonial {
+  border-top: 3px solid var(--ghana-gold);
+}
+
+.ud-testimonial-ratings i {
+  color: var(--ghana-gold);
+}
+
+/* Call-to-action sections */
+.cta-section {
+  background: linear-gradient(135deg, var(--ghana-green) 0%, #004d2d 100%);
+  color: var(--white);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.cta-section h2 {
+  color: var(--white);
+  margin-bottom: 20px;
+}
+
+.cta-section p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .payment-methods {
+    justify-content: center;
+  }
+  
+  .service-card {
+    margin-bottom: 30px;
+  }
+}
+
+/* Navigation active state */
+.navbar-nav .nav-item a.active,
+.navbar-nav .nav-item a:hover {
+  color: var(--ghana-gold) !important;
+}
+
+/* Success messages */
+.alert-success {
+  background-color: var(--ghana-green);
+  border-color: var(--ghana-green);
+  color: var(--white);
+}
+
+/* Links styling */
+a {
+  color: var(--ghana-green);
+}
+
+a:hover {
+  color: var(--ghana-gold);
+}
+
+/* Custom logo text */
+.ghana-tech-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--white) !important;
+  text-decoration: none;
+}
+
+.ghana-tech-logo span {
+  color: var(--ghana-gold);
+}
+
+/* Stats section */
+.stats-card {
+  text-align: center;
+  padding: 40px 20px;
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.stats-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--ghana-green);
+  margin-bottom: 10px;
+}
+
+.stats-text {
+  color: var(--text-light);
+  font-size: 16px;
+}
+
+/* Services Page Styles */
+.ud-page-banner {
+  background: linear-gradient(135deg, var(--ghana-green) 0%, #004d2d 100%);
+  padding: 120px 0 80px;
+  position: relative;
+}
+
+.ud-banner-content h1 {
+  color: var(--white);
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.ud-banner-content p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+}
+
+.ud-service-details {
+  padding: 80px 0;
+}
+
+.ud-service-details-item {
+  padding: 40px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.ud-service-details-item:last-child {
+  border-bottom: none;
+}
+
+.ud-service-details-content .tag {
+  display: inline-block;
+  background: var(--ghana-gold);
+  color: var(--text-dark);
+  padding: 5px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.ud-service-details-content h2 {
+  color: var(--ghana-green);
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.ud-service-details-content h4 {
+  color: var(--ghana-green);
+  font-size: 20px;
+  font-weight: 600;
+  margin: 30px 0 20px;
+}
+
+.ud-service-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px;
+}
+
+.ud-service-features li {
+  padding: 10px 0;
+  color: var(--text-light);
+  display: flex;
+  align-items: flex-start;
+}
+
+.ud-service-features li i {
+  color: var(--ghana-green);
+  font-size: 20px;
+  margin-right: 15px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ud-service-price {
+  background: var(--light-bg);
+  padding: 25px;
+  border-left: 4px solid var(--ghana-gold);
+  margin: 30px 0;
+  border-radius: 5px;
+}
+
+.ud-service-price p {
+  margin: 0;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.ud-service-price h3 {
+  color: var(--ghana-green);
+  font-size: 32px;
+  font-weight: 700;
+  margin: 5px 0 0;
+}
+
+.ud-service-details-image {
+  text-align: center;
+  padding: 20px;
+}
+
+.ud-service-details-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 991px) {
+  .ud-banner-content h1 {
+    font-size: 32px;
+  }
+  
+  .ud-service-details-content h2 {
+    font-size: 28px;
+  }
+  
+  .order-lg-1 {
+    order: 2;
+  }
+  
+  .order-lg-2 {
+    order: 1;
+  }
+}

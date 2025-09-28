@@ -1,0 +1,8 @@
+# Robots.txt for danieltechgh.com
+# Allow all crawlers
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://danieltechgh.com/sitemap.xml
